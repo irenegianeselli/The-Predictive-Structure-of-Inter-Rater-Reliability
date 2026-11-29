@@ -2,6 +2,7 @@
 
 **Reproducibility materials for the manuscript:**  
 *The Predictive Structure of Inter-Rater Reliability: Implications of Agreement and Alignment for a Future Rater*
+DOI: 10.1177/00131644261514455
 
 ## Overview
 
